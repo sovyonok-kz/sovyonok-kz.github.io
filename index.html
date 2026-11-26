@@ -22,6 +22,7 @@ footer{color:var(--muted);font-size:14px;padding:24px 0}
 .oferta p{margin:8px 0}.oferta h2{font-size:20px}
 .rk{display:inline-block;background:#fff;border-radius:10px;padding:8px 12px;line-height:0}.rk img{width:193px;height:auto;max-width:100%}
 footer .rk{padding:4px 8px;vertical-align:middle;margin-left:6px}footer .rk img{width:96px}
+.price .old{color:var(--muted);font-weight:600;font-size:22px;margin-right:8px}.until{font-weight:700;margin:0 0 8px}
 </style></head><body><div class="wrap">
 <header><img src="img/owl.png" alt="Совёнок"><div><h1>Домашка с Совёнком</h1>
 <p class="lead">Говорящий помощник с домашкой для детей 0–4 класса. По программе Казахстана, на русском и казахском.</p></div></header>
@@ -40,9 +41,11 @@ footer .rk{padding:4px 8px;vertical-align:middle;margin-left:6px}footer .rk img{
 <div class="shots"><img src="img/home.jpg" alt="Главный экран"><img src="img/solve.jpg" alt="Решаем задачу по шагам"><img src="img/games.jpg" alt="Игры"></div>
 
 <h2>Стоимость</h2>
-<div class="card"><p class="price">19 900 ₸</p>
+<div class="card"><div id="promo"><p class="price"><s class="old">19 990 ₸</s> 9 990 ₸</p>
+<p class="until">Цена запуска — до 13 декабря 2026 г. включительно. С 14 декабря — 19 990 ₸.</p></div>
+<p id="full" class="price" hidden>19 990 ₸</p>
 <p>Бессрочная лицензия на 1 компьютер. Покупка один раз, без подписки и скрытых платежей. Перед покупкой — <b>3 дня бесплатно</b>.</p>
-<a class="btn" href="https://apps.microsoft.com/detail/9ND668Z4KKWQ">Microsoft Store</a><a class="btn alt" href="https://t.me/sovyonok_kz">Telegram-канал</a></div>
+<a class="btn" href="https://apps.microsoft.com/detail/9ND668Z4KKWQ">Скачать бесплатно в Microsoft Store</a><a class="btn alt" href="https://t.me/sovyonok_kz">Telegram-канал</a></div>
 
 <h2>Оплата</h2>
 <div class="card pay"><a class="rk" href="https://robokassa.kz/" target="_blank" rel="noopener" title="Robokassa — платёжный сервис"><img src="img/robokassa.png" alt="Robokassa" width="193" height="37"></a>
@@ -60,9 +63,10 @@ footer .rk{padding:4px 8px;vertical-align:middle;margin-left:6px}footer .rk img{
 
 <h2>Как получить программу</h2>
 <div class="card"><ol>
-<li><b>Через Microsoft Store:</b> на компьютере откройте Microsoft Store → поиск «Совёнок» → «Получить». Оплата — в Microsoft Store.</li>
-<li><b>Напрямую:</b> после оплаты через платёжный сервис Robokassa.kz индивидуальный ключ активации и ссылка на установщик приходят
-на e-mail и (или) в Telegram-бот, как правило в течение 5 минут. Ключ вводится в программе: «Кабинет родителя» → «Ввести ключ».</li>
+<li><b>Скачать бесплатно:</b> на компьютере откройте Microsoft Store → поиск «Совёнок» → «Скачать». Первые 3 дня программа работает полностью бесплатно.</li>
+<li><b>Купить ключ:</b> в программе нажмите «Купить ключ» или напишите в Telegram-бот <a href="https://t.me/sovyonok_kz_bot">@sovyonok_kz_bot</a>.
+После оплаты через платёжный сервис Robokassa.kz индивидуальный ключ активации приходит на e-mail и (или) в Telegram-бот, как правило в течение 5 минут.
+Ключ вводится в программе: «Кабинет родителя» → «Ввести ключ».</li>
 </ol><p>Товар цифровой, доставляется в электронном виде, без материального носителя.</p></div>
 
 <h2>Возврат денежных средств</h2>
@@ -91,4 +95,6 @@ footer .rk{padding:4px 8px;vertical-align:middle;margin-left:6px}footer .rk img{
 <tr><td>Telegram</td><td><a href="https://t.me/sovyonok_kz">t.me/sovyonok_kz</a></td></tr>
 </table></div>
 
-<footer>© 2026 ИП «INFOCODE.kz» (Есендавлетова А. С.) · <a href="oferta.html">Договор публичной оферты</a> · <a href="privacy.html">Политика конфиденциальности</a> · <a href="https://t.me/sovyonok_kz">Telegram</a> · Оплата через <a class="rk" href="https://robokassa.kz/" target="_blank" rel="noopener"><img src="img/robokassa.png" alt="Robokassa" width="96" height="18"></a></footer></div></body></html>
+<footer>© 2026 ИП «INFOCODE.kz» (Есендавлетова А. С.) · <a href="oferta.html">Договор публичной оферты</a> · <a href="privacy.html">Политика конфиденциальности</a> · <a href="https://t.me/sovyonok_kz">Telegram</a> · Оплата через <a class="rk" href="https://robokassa.kz/" target="_blank" rel="noopener"><img src="img/robokassa.png" alt="Robokassa" width="96" height="18"></a></footer></div>
+<script>/* с 14.12.2026 00:00 по Алматы (UTC+5) — обычная цена */
+if(Date.now()>=Date.UTC(2026,11,13,19,0,0)){document.getElementById('promo').hidden=true;document.getElementById('full').hidden=false;}</script></body></html>
