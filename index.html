@@ -130,7 +130,7 @@ B.forEach(function(b){b.onclick=function(){L(b.dataset.l)}});L(H.dataset.lang);
 /* 23.12: цена и остаток из 300 — с сервера; не ответил — показываем 999 без числа */
 fetch('https://sovyonok-api-276993721934.us-central1.run.app/promo').then(function(r){return r.json()}).then(function(p){
 if(!p.left){document.getElementById('promo').hidden=true;document.getElementById('full').hidden=false;document.querySelectorAll('.pr').forEach(function(e){e.textContent='2 990'});return}
-var l=document.getElementById('left');l.querySelector('.ru').textContent='Осталось '+p.left+' из '+p.total;l.querySelector('.kk').textContent=p.total+' орыннан '+p.left+' қалды';l.hidden=false}).catch(function(){});
+if(p.left>100)return;var l=document.getElementById('left');l.querySelector('.ru').textContent='Осталось '+p.left+' из '+p.total;l.querySelector('.kk').textContent=p.total+' орыннан '+p.left+' қалды';l.hidden=false}).catch(function(){});
 if(/Windows/.test(navigator.userAgent))document.getElementById('phone').hidden=true;
 document.getElementById('copy').onclick=function(){var s=this,o=s.innerHTML,ok=function(){s.textContent=H.dataset.lang=='kk'?'Көшірілді ✓':'Скопировано ✓';setTimeout(function(){s.innerHTML=o},2000)};if(navigator.clipboard)navigator.clipboard.writeText('https://apps.microsoft.com/detail/9ND668Z4KKWQ').then(ok,function(){prompt('','https://apps.microsoft.com/detail/9ND668Z4KKWQ')});else prompt('','https://apps.microsoft.com/detail/9ND668Z4KKWQ')};
 </script></body></html>
