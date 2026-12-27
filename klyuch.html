@@ -1,0 +1,46 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><meta name="referrer" content="no-referrer">
+<title>Ваш ключ — Домашка с Совёнком</title><link rel="icon" href="img/icon.png"><style>
+*{box-sizing:border-box}body{margin:0;font-family:Segoe UI,system-ui,-apple-system,Roboto,Arial,sans-serif;background:linear-gradient(160deg,#6A35E8,#3B6BF0 45%,#17B6D8);min-height:100vh;color:#2B1D4F;font-size:18px;line-height:1.45;padding:16px}
+html[data-lang=ru] .kk,html[data-lang=kk] .ru,[hidden]{display:none!important}
+main{max-width:560px;margin:0 auto;background:#fff;border-radius:28px;padding:20px;text-align:center;box-shadow:0 12px 40px rgba(20,10,70,.35)}
+.owl{width:150px;height:auto}h1{font-size:27px;line-height:1.2;margin:8px 0 10px}
+.lang{display:flex;justify-content:flex-end}.lang button{font:inherit;font-size:15px;min-height:44px;padding:0 14px;border:0;border-radius:22px;background:transparent;color:#4A25B8;font-weight:700;cursor:pointer}.lang button[aria-pressed=true]{background:#EEE7FF}
+#key{font:800 20px/1.4 Consolas,Menlo,monospace;background:#FFF3C9;border:3px dashed #FF8A00;border-radius:18px;padding:16px 10px;overflow-wrap:anywhere;user-select:all;-webkit-user-select:all}
+.btn{display:flex;align-items:center;justify-content:center;width:100%;min-height:56px;margin:12px 0;padding:12px 18px;border:0;border-radius:28px;background:#FFC928;color:#3A2300;font-family:inherit;font-size:18px;font-weight:800;line-height:1.2;text-decoration:none;cursor:pointer}.btn.g{background:#0B7A45;color:#fff}.btn.v{background:#6A35E8;color:#fff}
+ol{text-align:left;padding-left:26px;margin:12px 0}li{margin:0 0 12px}.box{background:#E3F3FF;border-radius:20px;padding:14px 16px;margin:16px 0}.small{font-size:15px;color:#5A4B8C}a{color:#4A25B8}a.btn{color:#3A2300}a.btn.g,a.btn.v{color:#fff}
+.dots:after{content:"…";animation:d 1.2s steps(1) infinite}@keyframes d{33%{content:"."}66%{content:".."}}@media(prefers-reduced-motion:reduce){.dots:after{animation:none}}
+</style></head><body><main>
+<div class="lang"><button type="button" data-l="kk">Қазақша</button><button type="button" data-l="ru">Русский</button></div>
+<img class="owl" src="img/owl-hat.webp" width="525" height="640" alt="Совёнок в яркой тюбетейке">
+<section id="wait" aria-live="polite"><h1><span class="ru dots">Проверяем оплату</span><span class="kk dots" lang="kk">Төлемді тексеріп жатырмыз</span></h1><p><span class="ru">Обычно это несколько секунд. Не закрывайте страницу.</span><span class="kk" lang="kk">Әдетте бірнеше секунд. Бетті жаппаңыз.</span></p></section>
+<section id="ok" hidden><h1><span class="ru">Спасибо! Вот ваш ключ 🎉</span><span class="kk" lang="kk">Рақмет! Міне, сіздің кілтіңіз 🎉</span></h1>
+<div id="key"></div><button type="button" class="btn" id="copy"><span class="ru">📋 Скопировать ключ</span><span class="kk" lang="kk">📋 Кілтті көшіру</span></button>
+<a class="btn g" id="save" href="#" target="_blank" rel="noopener"><span class="ru">Сохранить себе в WhatsApp</span><span class="kk" lang="kk">WhatsApp-та өзіме сақтау</span></a>
+<div class="box"><b><span class="ru">📱 Теперь на телефоне</span><span class="kk" lang="kk">📱 Енді телефонда</span></b>
+<ol class="ru"><li>Откройте Совёнка кнопкой ниже и нажмите «📲 Установить на телефон».<br>Android: «Установить».<br>Айфон: «Поделиться» → «На экран „Домой“» → «Добавить».</li><li>Откройте Совёнка с нового значка, вставьте ключ и нажмите «Активировать».</li><li>В «Кабинете родителя» один раз скачайте класс по Wi-Fi и занимайтесь без интернета.</li></ol>
+<ol class="kk" lang="kk"><li>Төмендегі түймемен Совёнокты ашып, оны телефонға орнатыңыз.</li><li>Совёнокты жаңа белгішеден ашып, кілтті қойыңыз.</li><li>Сыныпты Wi-Fi арқылы бір рет жүктеп алып, интернетсіз оқыңыз.</li></ol>
+<a class="btn v" href="https://sovyonok.pages.dev/" target="_blank" rel="noopener"><span class="ru">🦉 Открыть Совёнка</span><span class="kk" lang="kk">🦉 Совёнокты ашу</span></a></div>
+<div class="box" id="bonus" hidden style="background:#FFE3EC"><span class="ru">🎁 А это бонус к Новому году: «Мастерская подарков Совёнка»! Ребёнок сам сделает подарок маме, папе, братику, сестрёнке, бабушке или дедушке.</span><span class="kk" lang="kk">🎁 Жаңа жылдық бонус: «Совёноктың сыйлықтар шеберханасы»!</span><a class="btn" href="https://sovyonok.pages.dev/podarok" target="_blank" rel="noopener"><span class="ru">Открыть Мастерскую</span><span class="kk" lang="kk">Шеберхананы ашу</span></a></div>
+<p class="small"><span class="ru">Один ключ — один компьютер и один телефон. Для компьютера с Windows: <a href="https://apps.microsoft.com/detail/9ND668Z4KKWQ">Microsoft Store</a> → «Кабинет родителя» → «Ввести ключ».</span><span class="kk" lang="kk">Бір кілт — бір компьютер мен бір телефонға. Windows компьютері үшін: <a href="https://apps.microsoft.com/detail/9ND668Z4KKWQ">Microsoft Store</a>.</span></p></section>
+<section id="late" hidden><h1><span class="ru" id="lt"></span><span class="kk" lang="kk" id="ltk"></span></h1><p><span class="ru" id="lp"></span><span class="kk" lang="kk" id="lpk"></span></p><button type="button" class="btn" id="again"><span class="ru">Проверить ещё раз</span><span class="kk" lang="kk">Қайта тексеру</span></button></section>
+<a class="btn g" id="help" href="#"><span class="ru">Нужна помощь? WhatsApp</span><span class="kk" lang="kk">Көмек керек пе? WhatsApp</span></a>
+<p class="small"><span class="ru" id="inv"></span></p><p class="small"><a href="./"><span class="ru">На главную</span><span class="kk" lang="kk">Басты бетке</span></a></p></main>
+<script>
+var API='https://sovyonok-api-276993721934.us-central1.run.app',H=document.documentElement,$=function(i){return document.getElementById(i)};
+function L(l){H.dataset.lang=H.lang=l;document.querySelectorAll('.lang button').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.l==l)});try{localStorage.setItem('lang',l)}catch(e){}}
+document.querySelectorAll('.lang button').forEach(function(b){b.onclick=function(){L(b.dataset.l)}});
+var l0='ru',ids=[],q=new URLSearchParams(location.search);try{l0=localStorage.getItem('lang')||'ru';ids=JSON.parse(localStorage.getItem('orders')||'[]')}catch(e){}L(l0=='kk'?'kk':'ru');
+/* номер заказа приходит от Robokassa (Shp_chat=w…) или лежит в этом браузере */
+var s=(/^w([0-9a-f]{32})$/.exec(q.get('Shp_chat')||'')||[])[1];if(s){ids=[s].concat(ids.filter(function(x){return x!=s})).slice(0,5);try{localStorage.setItem('orders',JSON.stringify(ids))}catch(e){}}
+var inv=(/^\d{1,10}$/.exec(q.get('InvId')||'')||[''])[0],n=0,key='';
+function help(){var t='Здравствуйте! Помогите с ключом Совёнка.'+(inv?' Номер счёта '+inv+'.':'');$('help').href='https://wa.me/77479448745?text='+encodeURIComponent(t);$('inv').textContent=inv?'Номер счёта: '+inv:''}
+function see(x){['wait','ok','late'].forEach(function(i){$(i).hidden=i!=x})}
+function late(a,b,c,d){$('lt').textContent=a;$('lp').textContent=b;$('ltk').textContent=c;$('lpk').textContent=d;see('late')}
+function none(){late('Оплаты пока не видно','Если вы только что оплатили, подождите минуту и нажмите «Проверить ещё раз». Если деньги списались, а ключа нет, напишите нам, мы пришлём его сами.','Төлем әзірге көрінбейді','Жаңа ғана төлесеңіз, бір минуттан кейін қайта тексеріңіз. Кілт келмесе, бізге жазыңыз.')}
+function ask(){if(!ids.length)return none();fetch(API+'/order',{method:'POST',body:JSON.stringify({o:ids})}).then(function(r){return r.json()}).then(function(d){
+if(d.paid){inv=d.inv||inv;help();if(d.key){key=d.key;$('key').textContent=key;$('bonus').hidden=!d.bonus;$('save').href='https://wa.me/?text='+encodeURIComponent('Ключ Совёнка: '+key+'\nСовёнок на телефоне: https://sovyonok.pages.dev/');see('ok')}else late('Оплата получена, спасибо!','Ключ пришлём в течение часа. Напишите нам в WhatsApp, чтобы мы знали, куда его отправить.','Төлем қабылданды, рақмет!','Кілтті бір сағат ішінде жібереміз. WhatsApp-қа жазыңыз.');return}next()}).catch(next)}
+function next(){if(++n<40)setTimeout(ask,n<20?2000:4000);else none()}
+$('again').onclick=function(){n=30;see('wait');ask()};
+$('copy').onclick=function(){var b=this,o=b.innerHTML,ok=function(){b.textContent=H.lang=='kk'?'Көшірілді ✓':'Скопировано ✓';setTimeout(function(){b.innerHTML=o},2000)},sel=function(){getSelection().selectAllChildren($('key'))};if(navigator.clipboard)navigator.clipboard.writeText(key).then(ok,sel);else sel()};
+help();ask();
+</script></body></html>
