@@ -1,0 +1,89 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Кто быстрее: мама или ребёнок?</title><meta name="description" content="Считайте картинки по очереди на одном телефоне. Игра на две минуты, без установки и регистрации.">
+<link rel="canonical" href="https://sovyonok.infocode.kz/igra/"><meta property="og:title" content="Кто быстрее: мама или ребёнок?"><meta property="og:description" content="Считайте картинки по очереди на одном телефоне. Две минуты, без установки."><meta property="og:image" content="https://sovyonok.infocode.kz/igra/og.jpg"><meta property="og:url" content="https://sovyonok.infocode.kz/igra/"><meta property="og:type" content="website">
+<link rel="icon" href="../img/icon.png"><style>
+:root{--ink:#2B1D4F;--kid:#E6246A;--mom:#5B2BD9;--ok:#0B7A45;color-scheme:light}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body{margin:0;min-height:100vh;min-height:100dvh;font-family:Segoe UI,system-ui,-apple-system,Roboto,Arial,sans-serif;color:var(--ink);background:#7CCDF5 radial-gradient(rgba(255,255,255,.35) 2px,transparent 2.5px) 0 0/22px 22px;font-size:18px;line-height:1.35;touch-action:manipulation}
+[hidden]{display:none!important}
+main{max-width:480px;margin:0 auto;padding:12px 14px 24px;min-height:100vh;min-height:100dvh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;text-align:center}
+h1{font-size:clamp(28px,8.6vw,38px);line-height:1.1;margin:0;font-weight:900;text-wrap:balance}h1 .k{color:#C2114F}h1 .m{color:#4A1FC0}
+h2{font-size:30px;line-height:1.15;margin:0;font-weight:900;text-wrap:balance}p{margin:0;text-wrap:pretty}
+.box{background:#fff;border-radius:24px;padding:16px;width:100%;box-shadow:0 6px 20px rgba(20,60,120,.18)}
+.owl{width:170px;height:auto;animation:b 2.6s ease-in-out infinite}.owl.s{width:120px}@keyframes b{50%{transform:translateY(-8px) rotate(2deg)}}
+button,.btn{font:inherit;font-weight:800;border:0;border-radius:28px;min-height:56px;padding:12px 24px;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;color:#3A2300;background:#FFC928;box-shadow:0 4px 0 #D79A00;font-size:20px;text-align:center}
+button:active,.btn:active{transform:translateY(3px);box-shadow:none}button:focus-visible,.btn:focus-visible{outline:4px solid #2B1D4F;outline-offset:2px}
+.wide{width:100%}.wa{background:#0B7A45;color:#fff;box-shadow:0 4px 0 #075A32}.soft{background:#EEE7FF;color:#4A25B8;box-shadow:0 4px 0 #CDBEF7}
+.cls{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:10px}.cls button{padding:8px 4px;font-size:17px;background:#EEE7FF;color:#4A25B8;box-shadow:none;border-radius:18px;line-height:1.2}.cls button[aria-pressed=true]{background:#4A25B8;color:#fff}
+.bar{display:flex;justify-content:space-between;align-items:center;width:100%;font-weight:800}.who{color:#fff;border-radius:18px;padding:6px 16px;background:var(--c)}.tm{background:#fff;border-radius:18px;padding:6px 14px;font-variant-numeric:tabular-nums;min-width:92px}
+.kid{--c:#C2114F}.mom{--c:var(--mom)}
+.board{display:grid;gap:4px;background:#fff;border:6px solid var(--c);border-radius:26px;padding:8px;width:min(100%,calc(100dvh - 300px));min-width:270px;aspect-ratio:1}
+.cell{position:relative;min-width:0;min-height:0;display:flex;align-items:center;justify-content:center}.cell img{width:100%;height:100%;object-fit:contain;display:block}.cell.t:after{content:"";position:absolute;inset:-1px;border:4px solid #FF1E3C;border-radius:50%}.done .cell:not(.t){opacity:.35}
+.ans{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;width:100%}.ans button{min-height:64px;padding:0;font-size:28px;background:#fff;color:var(--ink);box-shadow:0 4px 0 #B9D3E4;border-radius:20px}.ans button:disabled{opacity:.45;box-shadow:none}.ans button.yes{background:var(--ok);color:#fff;opacity:1}
+.say{min-height:28px;font-weight:800}
+.score{display:grid;grid-template-columns:1fr 1fr;gap:10px}.score div{border-radius:18px;padding:12px 6px;color:#fff;background:var(--c)}.score b{display:block;font-size:32px;line-height:1.15;font-variant-numeric:tabular-nums}
+.home{display:flex;gap:12px;align-items:center;text-align:left}.home img{width:84px;height:auto;flex:none}.home a{color:#4A25B8;font-weight:800}
+.mini{font-size:15px;color:#33506B}
+.cf{position:fixed;top:-20px;width:11px;height:16px;border-radius:3px;pointer-events:none;animation:f 2.4s linear forwards}@keyframes f{to{transform:translateY(110vh) rotate(700deg)}}
+@media (max-height:620px){.owl{width:120px}.owl.s{width:84px}.ans button{min-height:52px}main{gap:8px}.board{width:min(100%,calc(100dvh - 250px))}}
+@media (prefers-reduced-motion:reduce){.owl{animation:none}.cf{display:none}}
+</style></head><body><main>
+<section id="s0" style="display:contents">
+<h1>Кто быстрее: <span class="m">мама</span> или <span class="k">ребёнок</span>?</h1>
+<img class="owl" src="../try/owl1.webp" alt="Совёнок" width="170" height="170">
+<div class="box"><p>Считайте картинки по очереди на одном телефоне. У каждого три поля, маме достаются поля потруднее 😉</p>
+<p style="margin-top:14px"><b>В каком классе ребёнок?</b></p><div class="cls" id="cls"><button type="button" data-v="0" aria-pressed="false">0 класс<br>и младше</button><button type="button" data-v="1" aria-pressed="true">1–2<br>класс</button><button type="button" data-v="2" aria-pressed="false">3–4<br>класс</button></div></div>
+<button type="button" class="wide" id="go">Играть</button></section>
+<section id="s1" style="display:contents" hidden><img class="owl" src="../try/owl1.webp" alt="" width="170" height="170"><h2 id="pT"></h2><p class="box" id="pS"></p><button type="button" class="wide" id="pB">Начать</button></section>
+<section id="s2" style="display:contents" hidden><div class="bar"><span class="who" id="who"></span><span class="tm" id="tm">0,0 с</span></div><h2 id="q"></h2><div class="board" id="bd"></div><p class="say" id="say" aria-live="polite"></p><div class="ans" id="ans"></div><button type="button" class="wide" id="nx" style="visibility:hidden">Дальше</button></section>
+<section id="s3" style="display:contents" hidden><img class="owl s" src="../try/owl1.webp" alt="" width="120" height="120"><h2 id="eT"></h2>
+<div class="box"><div class="score"><div class="kid">Ребёнок<b id="eK"></b></div><div class="mom">Мама<b id="eM"></b></div></div></div>
+<a class="btn wa wide" id="sh" target="_blank" rel="noopener">Вызвать подругу</a><button type="button" class="soft wide" id="ag">Сыграть ещё раз</button>
+<div class="box home"><img src="../try/owl1.webp" alt="" width="84" height="84"><p>Совёнок помогает и с домашкой, <span style="white-space:nowrap">0–4 класс</span>.<br><b><span id="pr">999</span> ₸ навсегда</b><br><a id="site" href="../?from=igra">Посмотреть Совёнка</a></p></div></section>
+</main><script>
+(function(){
+var $=function(i){return document.getElementById(i)},API='https://sovyonok-api-276993721934.us-central1.run.app/promo';
+var live=/infocode\.kz$|github\.io$/.test(location.hostname),src=(/[?&]from=([a-z]{2,4})\b/.exec(location.search)||[])[1];
+function hit(e){return live?fetch(API+'?game='+e+(src?'&from='+src:'')).then(function(r){return r.json()}):Promise.reject()}
+hit('open').then(function(p){if(!p.left)$('pr').textContent='2 990'}).catch(function(){});
+/* группы похожих картинок; за одну игру группа встречается один раз */
+var N={rabbit:'зайчиков',bear:'медвежат',dog:'щенков',cat:'котят',cow:'коров',horse:'лошадок',goose:'гусей',apple:'яблок',strawberry:'клубничек',cherry:'вишенок',car:'машинок',bus:'автобусов',train:'паровозов',fish:'рыбок',whale:'китов',ship:'корабликов',banana:'бананов',cheese:'кусочков сыра',pear:'груш'};
+var G=[['rabbit','bear','dog','cat'],['cow','horse','goose'],['apple','strawberry','cherry'],['car','bus','train'],['fish','whale','ship'],['banana','cheese','pear']];
+var KID=[[3,3,4],[3,4,5],[4,5,5]],MOM=[4,5,6],R={3:[3,5],4:[5,8],5:[7,11],6:[10,14]},PEN=5000;
+var cls=1,turn,T,groups,cur,t0,pen,tick,hid,shown='s0',au=new Audio();
+function rnd(a,b){return a+Math.floor(Math.random()*(b-a+1))}
+function mix(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=rnd(0,i),x=a[i];a[i]=a[j];a[j]=x}return a}
+function play(n){au.src=n+'.mp3';var p=au.play();if(p)p.catch(function(){})}
+function show(id){['s0','s1','s2','s3'].forEach(function(s){$(s).hidden=s!==id});shown=id;scrollTo(0,0)}
+function sec(ms){return (ms/1000).toFixed(1).replace('.',',')+' с'}
+function kid(){return turn%2===0}
+function start(){turn=0;T=[0,0];groups=mix(G);hit('start').catch(function(){});ready()}
+function ready(){var r=(turn>>1)+1;$('pT').textContent=kid()?(turn?'Снова очередь ребёнка!':'Первым играет ребёнок!'):'Очередь мамы!';
+$('pS').textContent=turn?(kid()?'Передайте телефон ребёнку.':'Передайте телефон маме.')+' Поле '+r+' из 3.':'Время пойдёт сразу после кнопки. Ошибка добавляет 5 секунд.';
+show('s1');play(kid()?(turn?'kid2':'kid'):'mom');
+cur=make((kid()?KID[cls]:MOM)[turn>>1],groups[turn]);cur.cells.forEach(function(n){(new Image()).src=n+'.webp'})}
+function make(n,g){var m=mix(g),w=m[0],o=m.slice(1),c=rnd(R[n][0],R[n][1]),a=[],i;for(i=0;i<n*n;i++)a.push(i<c?w:o[rnd(0,o.length-1)]);
+var lo=Math.max(1,c-rnd(0,3));return{n:n,w:w,c:c,cells:mix(a),opt:[lo,lo+1,lo+2,lo+3]}}
+function run(){var p=kid()?'kid':'mom';$('who').textContent=kid()?'Ребёнок':'Мама';$('who').className='who '+p;$('q').textContent='Сколько '+N[cur.w]+'?';
+var b=$('bd');b.className='board '+p;b.style.gridTemplate='repeat('+cur.n+',1fr)/repeat('+cur.n+',1fr)';b.textContent='';
+cur.cells.forEach(function(n){var d=document.createElement('div'),m=new Image();d.className='cell';d.dataset.n=n;m.src=n+'.webp';m.alt='';m.draggable=false;d.appendChild(m);b.appendChild(d)});
+var A=$('ans');A.textContent='';A.hidden=false;cur.opt.forEach(function(v){var x=document.createElement('button');x.type='button';x.textContent=v;x.onclick=function(){pick(v,x)};A.appendChild(x)});
+$('nx').style.visibility='hidden';$('say').textContent='';show('s2');play('q-'+cur.w);pen=0;hid=0;t0=performance.now();clearInterval(tick);tick=setInterval(clock,100);clock()}
+function spent(){return performance.now()-t0+pen}
+function clock(){if(!hid)$('tm').textContent=sec(spent())}
+/* свернули телефон — время стоит */
+document.addEventListener('visibilitychange',function(){if(!tick)return;if(document.hidden)hid=performance.now();else if(hid){t0+=performance.now()-hid;hid=0}});
+function pick(v,x){if(!tick)return;if(v!==cur.c){x.disabled=true;pen+=PEN;$('say').textContent='Почти! Посчитай ещё раз. +5 секунд';play('no');return}
+var t=spent();clearInterval(tick);tick=null;T[turn%2]+=t;$('tm').textContent=sec(t);x.className='yes';[].forEach.call($('ans').children,function(e){e.disabled=true});
+[].forEach.call($('bd').children,function(e){if(e.dataset.n===cur.w)e.classList.add('t')});$('bd').classList.add('done');
+$('say').textContent='Верно, '+v+'! Отличная работа!';play(turn%3?'ok1':'ok2');party(18);$('nx').textContent=turn<5?'Дальше':'Посмотреть счёт';$('nx').style.visibility='visible'}
+function next(){turn++;turn<6?ready():finish()}
+function finish(){var k=Math.round(T[0]/100),m=Math.round(T[1]/100),r=k===m?'Одинаково быстро!':k<m?'Ребёнок сегодня быстрее!':'Мама сегодня быстрее!';
+$('eT').textContent=r;$('eK').textContent=sec(k*100);$('eM').textContent=sec(m*100);
+$('sh').href='https://wa.me/?text='+encodeURIComponent('Мы сыграли в «Кто быстрее: мама или ребёнок?» 😄\nРебёнок: '+sec(k*100)+', мама: '+sec(m*100)+'.\nА кто быстрее у вас?\nhttps://sovyonok.infocode.kz/igra/?from=wa');
+show('s3');play(k===m?'ok1':k<m?'ekid':'emom');party(40);hit('done').catch(function(){})}
+function party(n){for(var i=0;i<n;i++)(function(){var d=document.createElement('i');d.className='cf';d.style.left=rnd(0,97)+'vw';d.style.background=['#E6246A','#FFC928','#5B2BD9','#0B7A45','#fff'][rnd(0,4)];d.style.animationDelay=Math.random()*.5+'s';document.body.appendChild(d);setTimeout(function(){d.remove()},3200)})()}
+[].forEach.call($('cls').children,function(b){b.onclick=function(){cls=+b.dataset.v;[].forEach.call($('cls').children,function(c){c.setAttribute('aria-pressed',c===b)})}});
+$('go').onclick=start;$('pB').onclick=run;$('nx').onclick=next;$('ag').onclick=function(){show('s0')};$('sh').addEventListener('click',function(){hit('share').catch(function(){})});
+})();
+</script></body></html>
